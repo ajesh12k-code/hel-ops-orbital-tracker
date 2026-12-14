@@ -1,6 +1,6 @@
-# HEL-OPS v2.1 — Orbital Debris, Ascent Staging & Range Meteorology Mission Control
+# ICEYE DEMO: Orbital Debris, Ascent Staging & Range Meteorology Mission Control
 
-An end-to-end aerospace systems engineering demonstrator for Low Earth Orbit (LEO) X-band SAR satellite launch planning, real-time space debris conjunction screening, stage-separation modeling, and range meteorology impact analysis.
+An end-to-end aerospace systems engineering demonstrator for planning Low Earth Orbit (LEO) X-band SAR satellite launches, real-time space debris conjunction screening, stage-separation modeling, and range meteorology impact analysis.
 
 Built with a hybrid **Python (FastAPI + SGP4)** backend, a **Rust + WebAssembly (`wasm-pack`)** numerical conjunction engine, and a **React + TypeScript (Vite)** Mission Control frontend with automatic static fallback for **GitHub Pages**.
 
@@ -8,7 +8,7 @@ Built with a hybrid **Python (FastAPI + SGP4)** backend, a **Rust + WebAssembly 
 
 ## System Architecture
 
-![HEL-OPS System Architecture](docs/architecture.svg)
+![ICEYE DEMO System Architecture](docs/architecture.svg)
 
 ### Core Subsystems
 
